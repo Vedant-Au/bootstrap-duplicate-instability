@@ -4,6 +4,8 @@ Code, configuration, protocol and result summaries for the manuscript
 
 > *Bootstrap duplicates in inner cross-validation inflate the estimated instability of tuned prognostic models: a gene-expression case study and simulation* (2026, in preparation).
 
+**One-page summary:** [`project_summary.pdf`](project_summary.pdf) gives the question, the design and the main findings.
+
 The study applies the bootstrap stability check of Riley and Collins (2023, *Biometrical Journal* 65:2200302) to clinical, elastic-net and random-forest survival models in a gene-expression cohort (GSE7390), and examines what happens when copies of a patient in a bootstrap sample fall on both sides of the inner cross-validation used for tuning. A simulation calibrated to the cohort compares the procedures with a known truth.
 
 ## Contents
@@ -20,6 +22,7 @@ The study applies the bootstrap stability check of Riley and Collins (2023, *Bio
 | `out/` | Result summaries (JSON), verification records and figures, at the paths the scripts write them to |
 | `data/README.md` | How to obtain the data |
 | `run_all.sh` | The steps in the order they were run |
+| `project_summary.pdf` | One-page summary of the study and its findings |
 
 ## Not included
 
