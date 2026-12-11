@@ -1,0 +1,20 @@
+# §9 seed decomposition (protocol §19 A12; docs/14). Written 8 Oct 2026 (session 19), after A12 and before any §9 fit.
+# SA6 seed arm: S1 resamples, duplicate-aware inner CV, M1/M1r.
+name: D9_SA6_k9
+endpoint: tdm
+schemes: [S1]
+models: [M1, M1r]
+dup_aware_cv: true
+B: 20                         # A12: R = 20 resamples (b = 1..20)
+seed_resample_base: 20261004   # same resamples as the primary S1 (b = 1..20)
+seed_inner_base: 1900000      # A12: 10^6 + k*10^5 with k = 9
+l1_ratio: 0.5
+cv_repeats: 3
+cv_folds: 5
+top_k: 1000
+coxnet: {alpha_min_ratio: 0.01, max_iter: 1000000, tol: 1.0e-9}   # A8
+m0: {n_iter: 100}
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}
+workers: 2
+exclude_samples: []
+est_seconds: {ref: 200, S1: 170}

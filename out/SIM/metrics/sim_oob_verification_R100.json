@@ -1,0 +1,7 @@
+{
+ "R": 100,
+ "checks": 67,
+ "worst_abs_diff": 8.881784197001252e-16,
+ "failures": [],
+ "pass": true
+}

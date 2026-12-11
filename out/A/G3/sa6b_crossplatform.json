@@ -1,0 +1,74 @@
+{
+ "1": {
+  "idx_equal": true,
+  "machines": [
+   "claude|aarch64|py3.10.12",
+   "vm|x86_64|py3.13.16"
+  ],
+  "M1": {
+   "max_abs_pred": 4.440892098500626e-16,
+   "nsel": [
+    0,
+    0
+   ]
+  },
+  "M1r": {
+   "max_abs_pred": 4.440892098500626e-16,
+   "nsel": [
+    0,
+    0
+   ]
+  }
+ },
+ "2": {
+  "idx_equal": true,
+  "machines": [
+   "claude|aarch64|py3.10.12",
+   "vm|x86_64|py3.13.16"
+  ],
+  "M1": {
+   "max_abs_pred": 4.440892098500626e-16,
+   "nsel": [
+    2,
+    2
+   ]
+  },
+  "M1r": {
+   "max_abs_pred": 4.440892098500626e-16,
+   "nsel": [
+    0,
+    0
+   ]
+  }
+ },
+ "201": {
+  "idx_equal": true,
+  "machines": [
+   "claude|aarch64|py3.10.12",
+   "vm|x86_64|py3.13.16"
+  ],
+  "M1": {
+   "max_abs_pred": 5.551115123125783e-16,
+   "nsel_equal": true
+  },
+  "M1r": {
+   "max_abs_pred": 5.551115123125783e-16,
+   "nsel_equal": true
+  }
+ },
+ "202": {
+  "idx_equal": true,
+  "machines": [
+   "claude|aarch64|py3.10.12",
+   "vm|x86_64|py3.13.16"
+  ],
+  "M1": {
+   "max_abs_pred": 1.2212453270876722e-15,
+   "nsel_equal": true
+  },
+  "M1r": {
+   "max_abs_pred": 2.220446049250313e-15,
+   "nsel_equal": true
+  }
+ }
+}

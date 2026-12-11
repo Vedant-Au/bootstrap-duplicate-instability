@@ -1,0 +1,118 @@
+{
+ "cells": {
+  "S1|M0": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 6.938893903907228e-18,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S1|M2": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S1|M1": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S1|M1r": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S2|M0": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 6.938893903907228e-18,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S2|M1": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 1.3877787807814457e-17,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S2|M1r": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S2|M2": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S3|M0": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 6.938893903907228e-18,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S3|M2": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S3|M1": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "S3|M1r": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "SA6|M1": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 4.336808689942018e-19,
+   "d_CII": 0.0
+  },
+  "SA6|M1r": {
+   "file": "G3/g3_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 2.168404344971009e-19,
+   "d_CII": 0.0
+  },
+  "SA6b|M1": {
+   "file": "G3/sa6b_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 0.0,
+   "d_MCSE": 0.0,
+   "d_CII": 0.0
+  },
+  "SA6b|M1r": {
+   "file": "G3/sa6b_metrics.json",
+   "B_used": 200,
+   "d_MAPE": 6.938893903907228e-18,
+   "d_MCSE": 6.505213034913027e-19,
+   "d_CII": 0.0
+  }
+ },
+ "n_found": 16,
+ "max_diff": 1.3877787807814457e-17
+}

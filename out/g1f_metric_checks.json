@@ -1,0 +1,88 @@
+{
+  "run_utc": "2026-10-05T09:36:23Z",
+  "reps": 1000,
+  "uno_tau0.5": {
+    "hand_eq2.4": 0.6845535590121943,
+    "sksurv": 0.6845535590121942,
+    "diff": 1.1102230246251565e-16
+  },
+  "uno_tau1.0": {
+    "hand_eq2.4": 0.6935362476648752,
+    "sksurv": 0.6935362476648755,
+    "diff": 3.3306690738754696e-16
+  },
+  "uno_tau2.0": {
+    "hand_eq2.4": 0.6912121682406224,
+    "sksurv": 0.691212168240623,
+    "diff": 6.661338147750939e-16
+  },
+  "uno_tied_scores_tau1": {
+    "hand_eq2.4": 0.6787730072215641,
+    "sksurv": 0.6930220044049437
+  },
+  "cox_fit_vs_lifelines_max_abs_diff": 2.2919148522371202e-06,
+  "austin_reproduction": {
+    "correct": {
+      "event_time_percentiles_days": [
+        119.4,
+        214.1,
+        360.8,
+        553.2,
+        769.4
+      ],
+      "mean_ICI_by_percentile": [
+        0.0021,
+        0.0045,
+        0.0065,
+        0.006,
+        0.0041
+      ],
+      "mcse": [
+        0.0001,
+        0.0001,
+        0.0002,
+        0.0001,
+        0.0001
+      ]
+    },
+    "quadratic_omitted": {
+      "event_time_percentiles_days": [
+        101.0,
+        186.0,
+        322.0,
+        499.4,
+        690.6
+      ],
+      "mean_ICI_by_percentile": [
+        0.026,
+        0.0525,
+        0.0711,
+        0.0632,
+        0.0419
+      ],
+      "mcse": [
+        0.0001,
+        0.0002,
+        0.0003,
+        0.0002,
+        0.0002
+      ]
+    },
+    "austin_targets": {
+      "quadratic_omitted_RCS_N1000_Table1": [
+        0.026,
+        0.052,
+        0.071,
+        0.063,
+        0.042
+      ],
+      "correct_RCS_N1000_0pc_censoring_Fig9": "read from figure: roughly 0.002-0.009 (not tabulated)"
+    }
+  },
+  "noise_floor_N196_correct_model_t18pct": {
+    "mean_ICI": 0.007872842167371604,
+    "p95_ICI": 0.020147709467361878,
+    "mean_E50": 0.006960182348644319,
+    "mean_E90": 0.011089543373118557
+  }
+}

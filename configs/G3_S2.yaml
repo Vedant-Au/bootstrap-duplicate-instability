@@ -1,0 +1,19 @@
+# Gate G3 step 1 (docs/02b_protocol_A.md §8, §11): scheme S2 = bootstrap(m = 124), event-stratified. Written 7 Oct 2026 (session 16), before any S2 fit.
+# Separates the duplicate effect from the size effect [N6]: S2 has S3's size and S1's replacement. Settings as G2, Coxnet as A8.
+name: G3_S2
+endpoint: tdm                 # protocol §4.1 / DEC-2
+schemes: [S2]                 # §8: bootstrap(round(0.632n) = 124), with replacement; 22 events per resample
+models: [M0, M1, M1r, M2]     # §6; one config for all four (tol only affects the Coxnet models M1/M1r)
+B: 200                        # §8; raised to 500 per cell by the MCSE rule (A7 item 8)
+seed_resample_base: 20261004  # resample b uses seed 20261004 + b (§8, A7 item 3: same b shares a seed across schemes)
+seed_inner_base: 1000000      # CV folds and forest inside resample b use 10^6 + b (§8); reference fit b = 0
+l1_ratio: 0.5                 # alpha = 0.5 (§6, confirmed A2)
+cv_repeats: 3                 # repeated 3x 5-fold CV, lambda_min (§6); inner CV on the bootstrap sample as Riley does (§8)
+cv_folds: 5
+top_k: 1000                   # M1r / M2 inputs: top 1,000 probes by variance on the development rows (§6)
+coxnet: {alpha_min_ratio: 0.01, max_iter: 1000000, tol: 1.0e-9}   # A8: tol 1e-9, max_iter 1e6 for all Coxnet fits
+m0: {n_iter: 100}             # sksurv CoxPHSurvivalAnalysis default
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}   # §6, A1
+workers: 4                    # A8; stragglers: --workers 1 --n-jobs 4 (same results, verified A8 item 7)
+exclude_samples: []           # SA2 would list GSM178000, GSM178052
+est_seconds: {ref: 260, S2: 150}   # skip rule only (execution); worst-case seconds per task, tune with --est-scale

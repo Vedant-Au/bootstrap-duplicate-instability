@@ -1,0 +1,43 @@
+{
+ "dev manifest hashes": {
+  "pass": true,
+  "n": 100
+ },
+ "D_r001 regenerated bit-identical": {
+  "pass": true
+ },
+ "D_r057 regenerated bit-identical": {
+  "pass": true
+ },
+ "D_r100 regenerated bit-identical": {
+  "pass": true
+ },
+ "dev_reported": {
+  "events_total_min_med_max": [
+   31,
+   51.0,
+   66
+  ],
+  "events_5y_min_med_max": [
+   18,
+   36.0,
+   46
+  ]
+ },
+ "every D_r has >= 10 five-year events (needed for stratified resampling)": {
+  "pass": true,
+  "events_total_min_med_max": [
+   31,
+   51.0,
+   66
+  ],
+  "events_5y_min_med_max": [
+   18,
+   36.0,
+   46
+  ]
+ },
+ "_utc": "2026-11-03T23:29:13Z",
+ "_secs": 0.7,
+ "_all_pass": true
+}

@@ -1,0 +1,20 @@
+{
+  "check": "G1 lambda-CV (hand computation, simulated toy)",
+  "n": 80,
+  "p": 30,
+  "events": 44,
+  "tied_event_times": 32,
+  "kkt_max_abs_residual_active": 0.0002838855220150746,
+  "kkt_max_abs_residual_active_tol1e-13": 2.7709918368548636e-07,
+  "max_abs_diff_linear_predictor_default_vs_tight": 0.010635443904587483,
+  "max_abs_diff_rel_hazard_ratio_default_vs_tight": 0.010692201272921364,
+  "kkt_max_inactive_excess_over_bound": 5.551115123125783e-17,
+  "path_len": 100,
+  "loglik_vectorised": -136.05572962717318,
+  "loglik_brute": -136.05572962717318,
+  "alpha_selected_a_core": 0.44416043315494996,
+  "alpha_selected_hand": 0.44416043315494996,
+  "selected_index": 5,
+  "pass": true,
+  "run_utc": "2026-10-05T09:12:54Z"
+}

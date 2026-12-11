@@ -1,0 +1,195 @@
+{
+ "runs": {
+  "D9_S1_k1": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k2": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k3": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k4": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k5": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k6": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k7": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k8": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_S1_k9": {
+   "config_hashes": 1,
+   "machines": {
+    "vm|x86_64|py3.13.16": 20
+   }
+  },
+  "D9_SA6_k1": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k2": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k3": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k4": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k5": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k6": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k7": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k8": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  },
+  "D9_SA6_k9": {
+   "config_hashes": 1,
+   "machines": {
+    "claude|aarch64|py3.10.12": 19,
+    "vm|x86_64|py3.13.16": 1
+   }
+  }
+ },
+ "problems": [],
+ "genes": {
+  "S1|M1": {
+   "n_fits": 180,
+   "median": 89.0,
+   "null_fits": 0,
+   "max": 121
+  },
+  "S1|M1r": {
+   "n_fits": 180,
+   "median": 54.5,
+   "null_fits": 0,
+   "max": 97
+  },
+  "SA6|M1": {
+   "n_fits": 180,
+   "median": 1.5,
+   "null_fits": 88,
+   "max": 31
+  },
+  "SA6|M1r": {
+   "n_fits": 180,
+   "median": 0.0,
+   "null_fits": 102,
+   "max": 25
+  }
+ },
+ "full_data_genes": {
+  "M1": [
+   6,
+   51,
+   27,
+   21,
+   27,
+   9,
+   47,
+   21,
+   17,
+   36,
+   36,
+   27,
+   17,
+   36,
+   17,
+   9,
+   17,
+   9,
+   21,
+   15
+  ],
+  "M1r": [
+   6,
+   4,
+   9,
+   4,
+   9,
+   9,
+   6,
+   9,
+   4,
+   0,
+   1,
+   4,
+   1,
+   0,
+   6,
+   4,
+   4,
+   6,
+   4,
+   9
+  ]
+ },
+ "n_problems": 0
+}

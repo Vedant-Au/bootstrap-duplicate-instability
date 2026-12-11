@@ -1,0 +1,20 @@
+# Gate G3 part 2 (docs/02b_protocol_A.md §19 A11): SA6b = duplicate-aware inner CV under S2. Written 8 Oct 2026 (session 17), after A11 and before any SA6b fit.
+# The only change from G3_S2 (M1/M1r): inner-CV folds keep all bootstrap copies of a patient together (StratifiedGroupKFold). Same resamples and seeds as G3_S2.
+name: G3_SA6b
+endpoint: tdm                 # protocol §4.1 / DEC-2
+schemes: [S2]                 # A11: SA6 fold rule on S2's resamples (bootstrap m = 124)
+models: [M1, M1r]             # A11; M0 and M2 have no inner CV, so SA6b = S2 for them
+dup_aware_cv: true            # A9 item 2: groups = original patient index; only applies when the development rows contain duplicates
+B: 200                        # §8; raised to 500 per cell by the MCSE rule (A7 item 8)
+seed_resample_base: 20261004  # identical resamples to G3_S2 (A9 item 1)
+seed_inner_base: 1000000      # CV folds inside resample b use 10^6 + b (§8); reference fit b = 0 (no duplicates, so = primary reference)
+l1_ratio: 0.5                 # alpha = 0.5 (§6, confirmed A2)
+cv_repeats: 3                 # repeated 3x 5-fold CV, lambda_min (§6)
+cv_folds: 5
+top_k: 1000                   # M1r inputs: top 1,000 probes by variance on the development rows (§6)
+coxnet: {alpha_min_ratio: 0.01, max_iter: 1000000, tol: 1.0e-9}   # A8: tol 1e-9, max_iter 1e6
+m0: {n_iter: 100}             # unused (no M0 in this config)
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}   # unused (no M2 in this config)
+workers: 4                    # A8; stragglers: --workers 1 --n-jobs 4 (same results, verified A8 item 7)
+exclude_samples: []           # SA2 would list GSM178000, GSM178052
+est_seconds: {ref: 200, S2: 150}   # skip rule only (execution); tune with --est-scale

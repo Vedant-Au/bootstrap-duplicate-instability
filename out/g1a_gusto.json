@@ -1,0 +1,71 @@
+{
+  "gate": "G1a",
+  "run_utc": "2026-10-05T00:09:40Z",
+  "n": 40830,
+  "events": 2851,
+  "B": 500,
+  "seed_scheme": "numpy default_rng(int('1234'+str(i))), i=1..500",
+  "reference_fit": {
+    "coef_intercept_then": [
+      "const",
+      "htn",
+      "sex",
+      "age",
+      "hyp",
+      "hrt",
+      "pmi",
+      "ste"
+    ],
+    "beta": [
+      -10.248381330829295,
+      0.15024092990745477,
+      0.29761271665127587,
+      0.07924482748906428,
+      1.349949644995613,
+      0.7502535695867284,
+      0.6018589578913972,
+      0.1484085992768399
+    ],
+    "newton_iters": 8,
+    "max_abs_score": 8.252010186282632e-11,
+    "max_abs_diff_vs_sklearn_pred": 4.718447854656915e-15
+  },
+  "bootstrap_fits": {
+    "max_newton_iters": 8,
+    "max_abs_score": 3.4460943816319375e-10
+  },
+  "average_MAPE": 0.0026505571060124753,
+  "MCSE_batch_means": 2.8247290202274465e-05,
+  "MAPE_summary": {
+    "min": 6.727166248498595e-05,
+    "p25": 0.000758875997382769,
+    "median": 0.0015994034764950003,
+    "p75": 0.003451956287568562,
+    "p95": 0.008878561936206897,
+    "p99": 0.013335791975051406,
+    "max": 0.020964361319406564
+  },
+  "mean_original_risk": 0.06982610825373498,
+  "classification_instability_0.10": {
+    "mean": 0.010030859662013225,
+    "max": 0.556
+  },
+  "target": {
+    "average_MAPE": 0.0027,
+    "pass_range": [
+      0.0025,
+      0.0029
+    ],
+    "max_MAPE_approx": 0.02,
+    "source": "Riley & Collins 2023 Biom J p.10; N5 zip Section 4_1.do"
+  },
+  "pass_average": true,
+  "env": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "machine": "aarch64"
+  },
+  "runtime_s": 5.2
+}

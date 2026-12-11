@@ -1,0 +1,17 @@
+# Gate G2 (docs/02b_protocol_A.md §11): first GSE7390 result. Written 6 Oct 2026 (session 15), before any G2 fit.
+name: G2
+endpoint: tdm                 # protocol §4.1 / DEC-2
+schemes: [S1, S3]             # §8: bootstrap(n), subsample(0.632n); event-stratified
+models: [M0, M1, M1r, M2]     # §6
+B: 200                        # §8; raised to 500 per cell by the MCSE rule (metrics script decides)
+seed_resample_base: 20261004  # resample b uses seed 20261004 + b (§8)
+seed_inner_base: 1000000      # CV folds and forest inside resample b use 10^6 + b (§8); reference fit b = 0
+l1_ratio: 0.5                 # alpha = 0.5 (§6, confirmed A2)
+cv_repeats: 3                 # repeated 3x 5-fold CV, lambda_min (§6)
+cv_folds: 5
+top_k: 1000                   # M1r / M2 inputs: top 1,000 probes by variance on the development rows (§6)
+coxnet: {alpha_min_ratio: 0.01, max_iter: 100000, tol: null}   # A1; tol null = sksurv default 1e-7 (A3)
+m0: {n_iter: 100}             # sksurv CoxPHSurvivalAnalysis default
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}   # §6, A1
+workers: 3                    # A1
+exclude_samples: []           # SA2 would list GSM178000, GSM178052

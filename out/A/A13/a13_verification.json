@@ -1,0 +1,9 @@
+{
+ "max_abs_discrepancy": {
+  "avg_MAPE": 2.7755575615628914e-17,
+  "CII": 0.0,
+  "ratios_and_rel": 2.1203525637764134e-15
+ },
+ "n_cells": 16,
+ "n_refs": 21
+}

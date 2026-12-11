@@ -1,0 +1,19 @@
+# Pinned environment for Candidate A (02b_protocol_A.md §13). Recorded 5 Oct 2026, session 9.
+# Platform: Cowork Linux VM on Vedant's MacBook Air (aarch64), Python 3.10.12.
+# scikit-survival has no aarch64 wheel for Python 3.10, so pip builds it from source (needs gcc/g++; ~1.5 min).
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+scikit-survival==0.25.0
+joblib==1.6.0
+threadpoolctl==3.7.0
+pyarrow==25.0.1
+ecos==2.0.14
+osqp==0.6.7.post3
+qdldl==0.1.9.post1
+numexpr==2.14.1
+cloudpickle==3.1.2
+pyyaml==6.0.3   # configs (A7)
+# Verification-only (G1c, 5 Oct 2026, session 12): independent Cox/Breslow check. Not used by the analysis code.
+lifelines==0.30.0

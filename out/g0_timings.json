@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "machine": "aarch64",
+    "cpus": 4,
+    "python": "3.10.12",
+    "n": 196,
+    "resample": "S1 b=1",
+    "events_in_resample_5y": 35
+  },
+  "M0": {
+    "seconds": 0.0,
+    "peak_rss_mb_process_so_far": 392
+  },
+  "M1r": {
+    "seconds": 4.8,
+    "peak_rss_mb_process_so_far": 426
+  },
+  "M2": {
+    "seconds": 0.6,
+    "peak_rss_mb_process_so_far": 439
+  },
+  "M1": {
+    "seconds": 17.3,
+    "peak_rss_mb_process_so_far": 597
+  }
+}

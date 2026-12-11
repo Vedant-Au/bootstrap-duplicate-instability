@@ -1,0 +1,115 @@
+{
+ "sha256 params.npz": {
+  "pass": true
+ },
+ "sha256 population.npz": {
+  "pass": true
+ },
+ "M0 replica = fit_predict_M0 (<=1e-12)": {
+  "pass": true,
+  "max_abs": 0.0
+ },
+ "beta_clin stored = recomputed": {
+  "pass": true
+ },
+ "Weibull MLE rho profile vs Nelder-Mead (<=1e-5); reported only (A17 item 10)": {
+  "pass": true,
+  "rho": 0.8433455477946674,
+  "rho_nelder_mead": 0.8433455685875342,
+  "abs_diff": 2.079286676170966e-08,
+  "loglik_profile": -232.50317664178445,
+  "loglik_nm": -232.50317664178442
+ },
+ "joint calibration reproduces: mean 5-y risk = 35/196 and observed-event prob = 51/196 (<=1e-9)": {
+  "pass": true,
+  "rho": 0.7590379129262628,
+  "mean_risk5": 0.17857142857142858,
+  "mean_obs_event_prob": 0.2602040816326543
+ },
+ "censoring table = km_censoring": {
+  "pass": true,
+  "G5": 0.9464959979656101
+ },
+ "signal genes/signs reproducible": {
+  "pass": true
+ },
+ "population regenerated bit-identical (rows, Gsig, eta_clin)": {
+  "pass": true
+ },
+ "eta_gene via raw coefficients = stored c*S (<=1e-12)": {
+  "pass": true,
+  "max_abs": 3.552713678800501e-15
+ },
+ "Var(eta_gene)/Var(eta_clin) = 1 (<=1e-12)": {
+  "pass": false,
+  "ratio": 15.999999999999996
+ },
+ "ER=0 moments within 2x Gaussian expectation": {
+  "pass": true,
+  "n": 65313,
+  "mean_err": 0.2763170085966296,
+  "mean_err_expected": 0.24146676689535188,
+  "mean_rel_err": 0.0013428998533790357,
+  "cov_frob_err": 15.192782570712785,
+  "cov_frob_expected": 14.995402174873952,
+  "cov_rel_frob_err": 0.03538091609785905
+ },
+ "ER=1 moments within 2x Gaussian expectation": {
+  "pass": true,
+  "n": 134687,
+  "mean_err": 0.14449164268571635,
+  "mean_err_expected": 0.1574134250488626,
+  "mean_rel_err": 0.0006972462088619762,
+  "cov_frob_err": 9.24557837173148,
+  "cov_frob_expected": 9.134405402175526,
+  "cov_rel_frob_err": 0.029289820812958476
+ },
+ "population ER+ share ~ 132/196 (3 MCSE)": {
+  "pass": true,
+  "share": 0.673435
+ },
+ "fresh draw latent 5-y event share = 35/196 within 3 MCSE": {
+  "pass": true,
+  "share": 0.17886,
+  "target": 0.17857142857142858,
+  "z": 0.3369592931162179
+ },
+ "event-time sampler: share(T<=5y) = mean true risk within 3 MCSE": {
+  "pass": true,
+  "z": -1.0574099310140632
+ },
+ "censoring sampler: share(C>5y) = G-hat(5y) within 3 MCSE": {
+  "pass": true,
+  "share": 0.945175,
+  "G5": 0.9464959979656101,
+  "z": -2.62521345604515
+ },
+ "censoring times are observed censoring times": {
+  "pass": true
+ },
+ "fresh draw overall observed event share = 51/196 within 3 MCSE (A17 item 10)": {
+  "pass": true,
+  "share": 0.26123,
+  "z": 1.0457184854336115
+ },
+ "fresh_draw_reported": {
+  "observed_event_by_5y": 0.177795,
+  "censored_before_5y": 0.04625,
+  "overall_event_share": 0.26123,
+  "GSE7390": {
+   "event_by_5y": 0.17857142857142858,
+   "censored_before_5y": 0.04591836734693878,
+   "overall": 0.2602040816326531
+  }
+ },
+ "seeds unique across (r,b), j and DGM": {
+  "pass": true,
+  "n_outer": 603,
+  "n_inner": 10600,
+  "n_seedseq": 10100
+ },
+ "driver_checks": "see test_a16_driver.json and test_a16_driver_s1g.json",
+ "_utc": "2026-11-03T23:29:06Z",
+ "_secs": 12.2,
+ "_all_pass": false
+}

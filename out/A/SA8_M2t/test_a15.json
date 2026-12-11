@@ -1,0 +1,17 @@
+{
+ "1_defaults_max_abs_diff": 0.0,
+ "2_forced_grid_vs_M2_max_abs_diff": 0.0,
+ "3_uno_vs_sksurv_abs_diff": 0.0,
+ "3_fold_n": 25,
+ "4_p": 1005,
+ "4_max_features": {
+  "sqrt": 31,
+  "0.1": 100
+ },
+ "5_patients": 131,
+ "5_max_folds_per_patient": 1,
+ "5_ordinary_split_patients_in_2plus_val_folds": 46,
+ "6_grid_matches": true,
+ "pass": true,
+ "utc": "2026-10-12T19:11:59Z"
+}

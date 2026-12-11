@@ -1,0 +1,268 @@
+{
+ "amendments": [
+  "A7",
+  "A8",
+  "A9",
+  "A10",
+  "A11"
+ ],
+ "B": 200,
+ "reference_max_abs_diff_vs_primary": {
+  "S3|M0": 0.0,
+  "S3|M2": 0.0,
+  "S3|M1": 0.0,
+  "S3|M1r": 0.0,
+  "S2|M0": 0.0,
+  "S2|M1": 0.0,
+  "S2|M1r": 0.0,
+  "S2|M2": 0.0,
+  "SA6|M1": 6.661338147750939e-16,
+  "SA6|M1r": 3.3306690738754696e-16,
+  "SA6b|M1": 6.661338147750939e-16,
+  "SA6b|M1r": 3.3306690738754696e-16
+ },
+ "cells": {
+  "SA6b|M1": {
+   "B_used": 200,
+   "excluded": 0,
+   "refit": 0,
+   "avg_MAPE": 0.06014712632018433,
+   "max_MAPE": 0.18642309245441324,
+   "median_MAPE": 0.05131645743529212,
+   "MCSE_avg_MAPE": 0.001746073320046097,
+   "MCSE_over_estimate": 0.029030037291409964,
+   "median_stability_interval_width": 0.24165809118631273,
+   "CII_T1_mean": 0.19670918367346937,
+   "share_CII_ge_0.2_T1": 0.3877551020408163,
+   "share_CII_gt_0_T1": 0.9387755102040817,
+   "CII_T2_mean": 0.19242346938775512,
+   "share_CII_ge_0.2_T2": 0.3826530612244898,
+   "share_CII_gt_0_T2": 0.9948979591836735,
+   "unoC_original_median": 0.6339113192050196,
+   "unoC_original_p2.5_97.5": [
+    0.5325890871749553,
+    0.7877368324902356
+   ],
+   "unoC_oob_median": 0.5929356258709524,
+   "unoC_oob_p2.5_97.5": [
+    0.45127758013642766,
+    0.6973246854218864
+   ],
+   "unoC_oob_nan": 0,
+   "n_selected_median": 0.0,
+   "n_selected_p2.5_97.5": [
+    0.0,
+    31.025000000000006
+   ],
+   "n_selected_zero": 137,
+   "alpha_index_at_grid_edge": 137,
+   "jaccard_median": 0.0,
+   "jaccard_IQR": [
+    0.0,
+    1.0
+   ],
+   "pair_disagreement_median": 0.08109280118955636,
+   "spearman_J_vs_D": -0.23873652752330293
+  },
+  "SA6b|M1r": {
+   "B_used": 200,
+   "excluded": 0,
+   "refit": 0,
+   "avg_MAPE": 0.05945204799935515,
+   "max_MAPE": 0.1748724465036915,
+   "median_MAPE": 0.050896629788704933,
+   "MCSE_avg_MAPE": 0.0016252672678141852,
+   "MCSE_over_estimate": 0.027337447951865573,
+   "median_stability_interval_width": 0.24607293699418548,
+   "CII_T1_mean": 0.19176020408163266,
+   "share_CII_ge_0.2_T1": 0.3826530612244898,
+   "share_CII_gt_0_T1": 0.9285714285714286,
+   "CII_T2_mean": 0.18619897959183676,
+   "share_CII_ge_0.2_T2": 0.40816326530612246,
+   "share_CII_gt_0_T2": 0.9795918367346939,
+   "unoC_original_median": 0.6347686557389458,
+   "unoC_original_p2.5_97.5": [
+    0.5129482017724899,
+    0.7669119157609876
+   ],
+   "unoC_oob_median": 0.585328396144738,
+   "unoC_oob_p2.5_97.5": [
+    0.4465701050255767,
+    0.6956288023882575
+   ],
+   "unoC_oob_nan": 0,
+   "n_selected_median": 0.0,
+   "n_selected_p2.5_97.5": [
+    0.0,
+    24.025000000000006
+   ],
+   "n_selected_zero": 130,
+   "alpha_index_at_grid_edge": 130,
+   "jaccard_median": 0.0,
+   "jaccard_IQR": [
+    0.0,
+    1.0
+   ],
+   "pair_disagreement_median": 0.08087033381284325,
+   "spearman_J_vs_D": -0.2737859676677004
+  }
+ },
+ "mcse_rule_triggers": [
+  {
+   "arm": "SA6b",
+   "rule": "ranking within 2 paired MCSE",
+   "models": [
+    "M1",
+    "M1r"
+   ],
+   "diff": 0.0006950783208291882,
+   "mcse": 0.0007868911233657764,
+   "rel_change": 0.011691410880189147
+  }
+ ],
+ "A11_test3": {
+  "M1": {
+   "diff": -0.051197934579045784,
+   "mcse": 0.002325942664857411,
+   "rel_change": -0.45981325229487385,
+   "a_met": true,
+   "b_met": true,
+   "n_selected_median_SA6b": 0.0,
+   "n_selected_median_S2": 52.0,
+   "null_fits_SA6b": 137,
+   "null_fits_S2": 5,
+   "verdict": "supported"
+  },
+  "M1r": {
+   "diff": -0.03354471695740214,
+   "mcse": 0.002434444541459466,
+   "rel_change": -0.36070842865340697,
+   "a_met": true,
+   "b_met": true,
+   "n_selected_median_SA6b": 0.0,
+   "n_selected_median_S2": 29.0,
+   "null_fits_SA6b": 130,
+   "null_fits_S2": 19,
+   "verdict": "supported"
+  }
+ },
+ "A11_g": {
+  "ratio_M1_M0": {
+   "S1": 3.799747451379352,
+   "S2": 2.0577146792380336,
+   "S3": 1.2416576082523436,
+   "SA6": 1.2280509151376728,
+   "SA6b": 1.1115502002826905
+  },
+  "g": -0.2191268541184684,
+  "reading": "S2-S3 gap mostly leakage",
+  "paired_SA6b_minus_S3": {
+   "M1": {
+    "diff": 0.019815030100040657,
+    "mcse": 0.0021600447965961726,
+    "rel_change": 0.4912968071851454
+   },
+   "M1r": {
+    "diff": 0.021522512271357316,
+    "mcse": 0.0019229332523363974,
+    "rel_change": 0.5674341079653762
+   }
+  },
+  "caveat": "S2's M0 is raised by fewer distinct patients (A11); Test 3 is the primary reading"
+ },
+ "B500": {
+  "cells": {
+   "SA6b|M1": {
+    "B_used": 500,
+    "excluded": 0,
+    "refit": 0,
+    "avg_MAPE": 0.0582012799356382,
+    "max_MAPE": 0.1824383812399742,
+    "median_MAPE": 0.051151193024937716,
+    "MCSE_avg_MAPE": 0.0008575607737352554,
+    "MCSE_over_estimate": 0.01473439715902447,
+    "median_stability_interval_width": 0.2387355929092676,
+    "CII_T1_mean": 0.19043877551020413,
+    "share_CII_ge_0.2_T1": 0.37755102040816324,
+    "share_CII_gt_0_T1": 0.9489795918367347,
+    "CII_T2_mean": 0.18673469387755107,
+    "share_CII_ge_0.2_T2": 0.37755102040816324,
+    "share_CII_gt_0_T2": 1.0,
+    "unoC_original_median": 0.6330618254610912,
+    "unoC_original_p2.5_97.5": [
+     0.5335203329910654,
+     0.787054213020137
+    ],
+    "unoC_oob_median": 0.588028401622516,
+    "unoC_oob_p2.5_97.5": [
+     0.4466834561415716,
+     0.6898742041569573
+    ],
+    "unoC_oob_nan": 0,
+    "n_selected_median": 0.0,
+    "n_selected_p2.5_97.5": [
+     0.0,
+     31.524999999999977
+    ],
+    "n_selected_zero": 348,
+    "alpha_index_at_grid_edge": 348,
+    "jaccard_median": 0.0186932215234102,
+    "jaccard_IQR": [
+     0.0,
+     1.0
+    ],
+    "pair_disagreement_median": 0.07886054859299182,
+    "spearman_J_vs_D": -0.19936234075228046
+   },
+   "SA6b|M1r": {
+    "B_used": 500,
+    "excluded": 0,
+    "refit": 0,
+    "avg_MAPE": 0.05678533814852283,
+    "max_MAPE": 0.16957184860124797,
+    "median_MAPE": 0.049313356356582294,
+    "MCSE_avg_MAPE": 0.0009971491266988232,
+    "MCSE_over_estimate": 0.01755997514870416,
+    "median_stability_interval_width": 0.24072316878735336,
+    "CII_T1_mean": 0.18510204081632653,
+    "share_CII_ge_0.2_T1": 0.3826530612244898,
+    "share_CII_gt_0_T1": 0.9489795918367347,
+    "CII_T2_mean": 0.18168367346938774,
+    "share_CII_ge_0.2_T2": 0.3826530612244898,
+    "share_CII_gt_0_T2": 1.0,
+    "unoC_original_median": 0.6310015468821915,
+    "unoC_original_p2.5_97.5": [
+     0.52796501166948,
+     0.7402882007182825
+    ],
+    "unoC_oob_median": 0.5830117420858636,
+    "unoC_oob_p2.5_97.5": [
+     0.4430490551982932,
+     0.6912328669720219
+    ],
+    "unoC_oob_nan": 0,
+    "n_selected_median": 0.0,
+    "n_selected_p2.5_97.5": [
+     0.0,
+     22.0
+    ],
+    "n_selected_zero": 339,
+    "alpha_index_at_grid_edge": 339,
+    "jaccard_median": 0.0,
+    "jaccard_IQR": [
+     0.0,
+     1.0
+    ],
+    "pair_disagreement_median": 0.07745356346089083,
+    "spearman_J_vs_D": -0.17902501751231842
+   }
+  },
+  "paired_M1_minus_M1r": {
+   "diff": 0.0014159417871153685,
+   "mcse": 0.0006162020022742546,
+   "rel_change": 0.024934989088414926
+  },
+  "mcse_rule_triggers_after_extension": [],
+  "note": "A7 item 8: B raised to 500 for SA6b M1/M1r; triggers after extension are reported, not acted on again"
+ }
+}

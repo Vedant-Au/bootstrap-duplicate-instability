@@ -1,0 +1,20 @@
+# §9 full-data seeds for M2t (A15 item 4; A12 item 3). Written 12 Oct 2026 (session 24), before any M2t fit. Run with --only-schemes ref.
+# = SA8_M2t.yaml apart from name, schemes, models, B and seed_inner_base.
+name: D9_M2t_ref_k17
+endpoint: tdm
+schemes: [S1]
+models: [M2t]
+B: 20                         # A12: R = 20 resamples
+seed_resample_base: 20261004
+seed_inner_base: 2700000      # A12: 10^6 + k*10^5, k = 17 (run with --only-schemes ref)
+l1_ratio: 0.5
+cv_repeats: 3
+cv_folds: 5
+top_k: 1000                   # M2t inputs = M1r/M2 inputs (A15 item 1)
+coxnet: {alpha_min_ratio: 0.01, max_iter: 100000, tol: null}   # unused here (no Coxnet model)
+m0: {n_iter: 100}
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}
+m2t: {grid: [[5, sqrt], [5, 0.1], [15, sqrt], [15, 0.1], [30, sqrt], [30, 0.1]], cv_folds: 5, n_estimators: 500, n_jobs: 1}
+workers: 3
+exclude_samples: []
+est_seconds: {ref: 45, S1: 40, S3: 22}   # execution only; from test_a15 --timing (Air, 4 threads: S3 14 s, S1 26 s)

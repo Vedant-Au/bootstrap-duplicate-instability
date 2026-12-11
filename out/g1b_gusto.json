@@ -1,0 +1,376 @@
+{
+  "gate": "G1b",
+  "run_utc": "2026-10-05T09:10:28Z",
+  "K": 20,
+  "B": 500,
+  "average_MAPE_by_subsample": [
+    0.019831605669330652,
+    0.02002397627399577,
+    0.018999319233704803,
+    0.020720284476801878,
+    0.018530267650205677,
+    0.018934910393561547,
+    0.02029022529062713,
+    0.02073742207445284,
+    0.019818398643035768,
+    0.020215418340391218,
+    0.02118768747135487,
+    0.018661179041222366,
+    0.019220614355952008,
+    0.01967950496979588,
+    0.020636532065325307,
+    0.018594239964382597,
+    0.020357439853843893,
+    0.01970263197867566,
+    0.020676941741706766,
+    0.01950670191100077
+  ],
+  "median": 0.01982500215618321,
+  "p2.5": 0.018560654499439715,
+  "p97.5": 0.020973811407826407,
+  "target": 0.019,
+  "target_source": "Riley & Collins 2023 N5 supplement Fig S2",
+  "pass": true,
+  "parts": [
+    {
+      "k": 1,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 56,
+        "gstar": 28,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.019831605669330652,
+      "max_MAPE": 0.12677601050909135,
+      "share_boot_at_stop_end": 0.036,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 162.3
+    },
+    {
+      "k": 2,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 52,
+        "gstar": 37,
+        "at_stop_end": false,
+        "n_nonzero": 7
+      },
+      "average_MAPE": 0.02002397627399577,
+      "max_MAPE": 0.13389335730553603,
+      "share_boot_at_stop_end": 0.062,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 138.5
+    },
+    {
+      "k": 3,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 54,
+        "gstar": 36,
+        "at_stop_end": false,
+        "n_nonzero": 7
+      },
+      "average_MAPE": 0.018999319233704803,
+      "max_MAPE": 0.1224333030192652,
+      "share_boot_at_stop_end": 0.018,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 152.0
+    },
+    {
+      "k": 4,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 53,
+        "gstar": 52,
+        "at_stop_end": true,
+        "n_nonzero": 7
+      },
+      "average_MAPE": 0.020720284476801878,
+      "max_MAPE": 0.14236409131790612,
+      "share_boot_at_stop_end": 0.048,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 131.2
+    },
+    {
+      "k": 5,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 57,
+        "gstar": 27,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.018530267650205677,
+      "max_MAPE": 0.1145652485732789,
+      "share_boot_at_stop_end": 0.0,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 155.0
+    },
+    {
+      "k": 6,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 53,
+        "gstar": 26,
+        "at_stop_end": false,
+        "n_nonzero": 5
+      },
+      "average_MAPE": 0.018934910393561547,
+      "max_MAPE": 0.11749130626184381,
+      "share_boot_at_stop_end": 0.018,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 160.5
+    },
+    {
+      "k": 7,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 52,
+        "gstar": 20,
+        "at_stop_end": false,
+        "n_nonzero": 5
+      },
+      "average_MAPE": 0.02029022529062713,
+      "max_MAPE": 0.13579052983427004,
+      "share_boot_at_stop_end": 0.012,
+      "share_boot_all_zero": 0.002,
+      "runtime_s": 146.5
+    },
+    {
+      "k": 8,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 51,
+        "gstar": 43,
+        "at_stop_end": false,
+        "n_nonzero": 7
+      },
+      "average_MAPE": 0.02073742207445284,
+      "max_MAPE": 0.12036343900601655,
+      "share_boot_at_stop_end": 0.098,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 131.8
+    },
+    {
+      "k": 9,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 59,
+        "gstar": 30,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.019818398643035768,
+      "max_MAPE": 0.11773665236005462,
+      "share_boot_at_stop_end": 0.018,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 167.7
+    },
+    {
+      "k": 10,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 55,
+        "gstar": 54,
+        "at_stop_end": true,
+        "n_nonzero": 7
+      },
+      "average_MAPE": 0.020215418340391218,
+      "max_MAPE": 0.12969396271893252,
+      "share_boot_at_stop_end": 0.068,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 142.7
+    },
+    {
+      "k": 11,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 55,
+        "gstar": 23,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.02118768747135487,
+      "max_MAPE": 0.1332461716672179,
+      "share_boot_at_stop_end": 0.024,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 156.8
+    },
+    {
+      "k": 12,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 52,
+        "gstar": 24,
+        "at_stop_end": false,
+        "n_nonzero": 4
+      },
+      "average_MAPE": 0.018661179041222366,
+      "max_MAPE": 0.12437793190518624,
+      "share_boot_at_stop_end": 0.014,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 144.1
+    },
+    {
+      "k": 13,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 55,
+        "gstar": 32,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.019220614355952008,
+      "max_MAPE": 0.10815221827290683,
+      "share_boot_at_stop_end": 0.038,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 162.0
+    },
+    {
+      "k": 14,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 54,
+        "gstar": 27,
+        "at_stop_end": false,
+        "n_nonzero": 7
+      },
+      "average_MAPE": 0.01967950496979588,
+      "max_MAPE": 0.1309862364168271,
+      "share_boot_at_stop_end": 0.02,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 149.1
+    },
+    {
+      "k": 15,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 53,
+        "gstar": 33,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.020636532065325307,
+      "max_MAPE": 0.11350794401184885,
+      "share_boot_at_stop_end": 0.046,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 150.3
+    },
+    {
+      "k": 16,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 54,
+        "gstar": 29,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.018594239964382597,
+      "max_MAPE": 0.12110203644790464,
+      "share_boot_at_stop_end": 0.014,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 143.2
+    },
+    {
+      "k": 17,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 55,
+        "gstar": 25,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.020357439853843893,
+      "max_MAPE": 0.13275725779065314,
+      "share_boot_at_stop_end": 0.014,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 144.8
+    },
+    {
+      "k": 18,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 58,
+        "gstar": 25,
+        "at_stop_end": false,
+        "n_nonzero": 4
+      },
+      "average_MAPE": 0.01970263197867566,
+      "max_MAPE": 0.14845130804161194,
+      "share_boot_at_stop_end": 0.012,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 179.7
+    },
+    {
+      "k": 19,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 52,
+        "gstar": 21,
+        "at_stop_end": false,
+        "n_nonzero": 6
+      },
+      "average_MAPE": 0.020676941741706766,
+      "max_MAPE": 0.1149326324925867,
+      "share_boot_at_stop_end": 0.024,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 118.7
+    },
+    {
+      "k": 20,
+      "B": 500,
+      "n": 752,
+      "events": 53,
+      "original_fit": {
+        "grid_len": 56,
+        "gstar": 35,
+        "at_stop_end": false,
+        "n_nonzero": 7
+      },
+      "average_MAPE": 0.01950670191100077,
+      "max_MAPE": 0.12752745817760447,
+      "share_boot_at_stop_end": 0.036,
+      "share_boot_all_zero": 0.0,
+      "runtime_s": 148.1
+    }
+  ]
+}

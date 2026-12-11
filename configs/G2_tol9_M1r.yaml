@@ -1,0 +1,18 @@
+# A8 (6 Oct 2026, session 15): Coxnet refit at tol 1e-9 after the A3 safeguard triggered. Same resamples and seeds as G2.yaml.
+name: G2_tol9_M1r
+endpoint: tdm                 # protocol §4.1 / DEC-2
+schemes: [S1, S3]             # §8: bootstrap(n), subsample(0.632n); event-stratified
+models: [M1r]                 # A8: Coxnet refit at tol 1e-9 (A3 safeguard triggered)
+B: 200                        # §8; raised to 500 per cell by the MCSE rule (metrics script decides)
+seed_resample_base: 20261004  # resample b uses seed 20261004 + b (§8)
+seed_inner_base: 1000000      # CV folds and forest inside resample b use 10^6 + b (§8); reference fit b = 0
+l1_ratio: 0.5                 # alpha = 0.5 (§6, confirmed A2)
+cv_repeats: 3                 # repeated 3x 5-fold CV, lambda_min (§6)
+cv_folds: 5
+top_k: 1000                   # M1r / M2 inputs: top 1,000 probes by variance on the development rows (§6)
+coxnet: {alpha_min_ratio: 0.01, max_iter: 1000000, tol: 1.0e-9}   # A3 -> A8: tol 1e-9; max_iter 1e6
+m0: {n_iter: 100}             # sksurv CoxPHSurvivalAnalysis default
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}   # §6, A1
+workers: 4                    # A8; stragglers: --workers 1 --n-jobs 4 (same results, verified)
+exclude_samples: []           # SA2 would list GSM178000, GSM178052
+est_seconds: {ref: 45, S1: 42, S3: 28}   # skip rule (A8)

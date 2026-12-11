@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+data/*
+!data/README.md
+data_raw/
+papers/
+# stored predictions and run logs (deposited separately)
+out/**/*.npz
+out/**/*.parquet
+out/**/run_log.jsonl
+out/**/_incoming/
+out/**/_outgoing/
+out/**/_started/
+.DS_Store

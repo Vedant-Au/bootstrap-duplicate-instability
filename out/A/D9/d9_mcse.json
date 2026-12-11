@@ -1,0 +1,37 @@
+{
+ "n_boot": 2000,
+ "rng_seed": 20261009,
+ "large_if_mcse_r_gt": 0.05,
+ "cells": {
+  "S1|M1": {
+   "median_share": 0.02499890890721146,
+   "mcse_over_resamples": 0.005531308126813975,
+   "se_over_patients": 0.002144223168703305,
+   "large": false
+  },
+  "S1|M1r": {
+   "median_share": 0.04506527888116292,
+   "mcse_over_resamples": 0.009473744480301772,
+   "se_over_patients": 0.0033035608155376557,
+   "large": false
+  },
+  "S1|M2": {
+   "median_share": 0.054422796035808435,
+   "mcse_over_resamples": 0.003384718365961945,
+   "se_over_patients": 0.002659957595563408,
+   "large": false
+  },
+  "SA6|M1": {
+   "median_share": 0.03504370555245197,
+   "mcse_over_resamples": 0.012931373707904387,
+   "se_over_patients": 0.004222516292382802,
+   "large": false
+  },
+  "SA6|M1r": {
+   "median_share": 0.0638739764697015,
+   "mcse_over_resamples": 0.016982889950977482,
+   "se_over_patients": 0.007441399150130314,
+   "large": false
+  }
+ }
+}

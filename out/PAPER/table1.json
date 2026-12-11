@@ -1,0 +1,36 @@
+{
+ "n_series": 198,
+ "n_analysis": 196,
+ "excluded_missing_grade": 2,
+ "tdm_events": 51,
+ "tdm_events_5y": 35,
+ "censored_before_5y": 9,
+ "followup_reverseKM_median_y": 13.634496919917865,
+ "tdm_time_max_y": 24.93634496919918,
+ "age_q": [
+  42.0,
+  46.0,
+  51.0
+ ],
+ "age_range": [
+  24.0,
+  60.0
+ ],
+ "age_lt50": 130,
+ "size_q_cm": [
+  1.7,
+  2.0,
+  2.5
+ ],
+ "grade_counts": {
+  "1": 30,
+  "2": 83,
+  "3": 83
+ },
+ "er_pos": 132,
+ "er_neg": 64,
+ "events5y_er_neg": 18,
+ "events5y_er_pos": 17,
+ "events5y_age_lt50": 25,
+ "events5y_age_ge50": 10
+}

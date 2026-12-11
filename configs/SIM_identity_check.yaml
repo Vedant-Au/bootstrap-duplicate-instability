@@ -1,0 +1,18 @@
+# A16 code check only: run_A on GSE7390 with cv_repeats 1, to compare with the simulation driver's fitters.
+# Copy of G2_tol9_M1.yaml with models [M0, M1, M2] and cv_repeats 1. Nothing is run from this config by run_A's chunk mode.
+name: SIM_identity_check
+endpoint: tdm
+schemes: [S1, S3]
+models: [M0, M1, M2]
+B: 1
+seed_resample_base: 20261004
+seed_inner_base: 1000000
+l1_ratio: 0.5
+cv_repeats: 1
+cv_folds: 5
+top_k: 1000
+coxnet: {alpha_min_ratio: 0.01, max_iter: 1000000, tol: 1.0e-9}
+m0: {n_iter: 100}
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}
+workers: 1
+exclude_samples: []

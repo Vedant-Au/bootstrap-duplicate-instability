@@ -1,0 +1,27 @@
+{
+ "cells_checked": 8,
+ "E5": {
+  "S1": {
+   "diff": 0.040451962699262566,
+   "mcse": 0.0016261796393102518,
+   "verdict_agrees": true
+  },
+  "S3": {
+   "diff": -0.004050377700212232,
+   "mcse": 0.0005963287334028359,
+   "verdict_agrees": true
+  }
+ },
+ "ranking_S1_agrees": true,
+ "tuning_counts_S1_agree": true,
+ "ranking_S3_agrees": true,
+ "tuning_counts_S3_agree": true,
+ "test4": {
+  "diff": -0.04195786132471427,
+  "mcse": 0.001930529714437236,
+  "rel": -0.5385088075060782,
+  "verdict_agrees": true
+ },
+ "max_abs_discrepancy": 2.220446049250313e-16,
+ "all_agree": true
+}

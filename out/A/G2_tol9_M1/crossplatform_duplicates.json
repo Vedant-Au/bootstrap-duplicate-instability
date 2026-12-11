@@ -1,0 +1,74 @@
+[
+ {
+  "file": "S1/b046.npz",
+  "max_abs_diff": 1.4876988529977098e-14,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S1/b047.npz",
+  "max_abs_diff": 2.1649348980190553e-14,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S1/b048.npz",
+  "max_abs_diff": 3.26405569239796e-14,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S3/b140.npz",
+  "max_abs_diff": 4.440892098500626e-16,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S3/b141.npz",
+  "max_abs_diff": 4.440892098500626e-16,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S3/b142.npz",
+  "max_abs_diff": 4.440892098500626e-16,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S3/b143.npz",
+  "max_abs_diff": 2.220446049250313e-16,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S3/b144.npz",
+  "max_abs_diff": 4.440892098500626e-16,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ },
+ {
+  "file": "S3/b146.npz",
+  "max_abs_diff": 6.661338147750939e-16,
+  "same_alpha_index": true,
+  "same_selected": true,
+  "air": "claude|aarch64|py3.10.12",
+  "cloud": "vm|x86_64|py3.13.16"
+ }
+]

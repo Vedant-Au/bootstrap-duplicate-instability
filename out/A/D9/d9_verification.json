@@ -1,0 +1,83 @@
+{
+ "cells": {
+  "S1|M0": {
+   "recomputed": {
+    "median_share": 3.6629315404071204e-31,
+    "median_sd_seed": 2.620906357537625e-17,
+    "median_sd_sample": 0.04472407950594915
+   },
+   "metrics_script": {
+    "median_share": 6.585321335116349e-31,
+    "median_sd_seed": 3.7180490683881544e-17,
+    "median_sd_sample": 0.044724079505949144
+   },
+   "max_abs_diff": 1.0971427108505294e-17
+  },
+  "S1|M1": {
+   "recomputed": {
+    "median_share": 0.024998908907211452,
+    "median_sd_seed": 0.011511204672049531,
+    "median_sd_sample": 0.06909168657684867
+   },
+   "metrics_script": {
+    "median_share": 0.02499890890721146,
+    "median_sd_seed": 0.011511204672049533,
+    "median_sd_sample": 0.06909168657684867
+   },
+   "max_abs_diff": 6.938893903907228e-18
+  },
+  "S1|M1r": {
+   "recomputed": {
+    "median_share": 0.045065278881162935,
+    "median_sd_seed": 0.017133425591453776,
+    "median_sd_sample": 0.09629916115879701
+   },
+   "metrics_script": {
+    "median_share": 0.04506527888116292,
+    "median_sd_seed": 0.01713342559145378,
+    "median_sd_sample": 0.09629916115879703
+   },
+   "max_abs_diff": 1.3877787807814457e-17
+  },
+  "S1|M2": {
+   "recomputed": {
+    "median_share": 0.05442279603580844,
+    "median_sd_seed": 0.008789008657912191,
+    "median_sd_sample": 0.03650554221765103
+   },
+   "metrics_script": {
+    "median_share": 0.054422796035808435,
+    "median_sd_seed": 0.008789008657912191,
+    "median_sd_sample": 0.03650554221765104
+   },
+   "max_abs_diff": 6.938893903907228e-18
+  },
+  "SA6|M1": {
+   "recomputed": {
+    "median_share": 0.03504370555245197,
+    "median_sd_seed": 0.008827828929830972,
+    "median_sd_sample": 0.051102649531652215
+   },
+   "metrics_script": {
+    "median_share": 0.03504370555245197,
+    "median_sd_seed": 0.008827828929830965,
+    "median_sd_sample": 0.05110264953165222
+   },
+   "max_abs_diff": 6.938893903907228e-18
+  },
+  "SA6|M1r": {
+   "recomputed": {
+    "median_share": 0.06387397646970153,
+    "median_sd_seed": 0.011438537670683608,
+    "median_sd_sample": 0.047778265830683786
+   },
+   "metrics_script": {
+    "median_share": 0.0638739764697015,
+    "median_sd_seed": 0.011438537670683608,
+    "median_sd_sample": 0.0477782658306838
+   },
+   "max_abs_diff": 2.7755575615628914e-17
+  }
+ },
+ "max_abs_discrepancy": 2.7755575615628914e-17
+}

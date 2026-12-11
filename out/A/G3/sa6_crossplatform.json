@@ -1,0 +1,40 @@
+{
+ "41": {
+  "idx_same": true,
+  "machines": [
+   "claude|aarch64|py3.10.12",
+   "vm|x86_64|py3.13.16"
+  ],
+  "M1": {
+   "max_abs": 6.661338147750939e-16,
+   "same_alpha_index": true,
+   "same_genes": true,
+   "n_sel": 6
+  },
+  "M1r": {
+   "max_abs": 2.220446049250313e-16,
+   "same_alpha_index": true,
+   "same_genes": true,
+   "n_sel": 5
+  }
+ },
+ "42": {
+  "idx_same": true,
+  "machines": [
+   "claude|aarch64|py3.10.12",
+   "vm|x86_64|py3.13.16"
+  ],
+  "M1": {
+   "max_abs": 3.3306690738754696e-16,
+   "same_alpha_index": true,
+   "same_genes": true,
+   "n_sel": 2
+  },
+  "M1r": {
+   "max_abs": 8.881784197001252e-16,
+   "same_alpha_index": true,
+   "same_genes": true,
+   "n_sel": 15
+  }
+ }
+}

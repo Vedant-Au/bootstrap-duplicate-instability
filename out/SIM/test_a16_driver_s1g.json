@@ -1,0 +1,21 @@
+{
+ "driver S1g M1 = run_A dup_aware_cv M1 on GSE7390 S1 b=1 (<=1e-12)": {
+  "pass": true,
+  "max_abs": 0.0,
+  "n_selected": 4,
+  "secs": 63.5
+ },
+ "S1g = S1 rows; grouped folds put no patient in two folds; S3 has no duplicates": {
+  "pass": true,
+  "n_checked": 3
+ },
+ "S1 resamples distinct across (r, b) (100 checked)": {
+  "pass": true
+ },
+ "truth prediction pool = D_1..D_100 stacked in order": {
+  "pass": true
+ },
+ "_utc": "2026-10-13T22:19:37Z",
+ "_secs": 64.3,
+ "_all_pass": true
+}

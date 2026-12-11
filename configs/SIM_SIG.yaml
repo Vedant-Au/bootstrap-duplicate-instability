@@ -1,0 +1,18 @@
+# A18 (POST HOC SIM-SIG). Copy of SIM_core.yaml (A16 M, A17); only name, R_core comment and this line changed. 3 Nov 2026.
+name: SIM_SIG
+R_core: 50                    # A18 item 5: R = 50, no extension (POST HOC stronger-signal scenario)
+B: 100                        # A16 M.1
+J: 500                        # A16 D.7 / E
+schemes: [S1, S3]             # A16 M.1; S1g = S1 resamples with grouped M1 folds (M1 only)
+s1g: true
+models: [M0, M1, M2]          # A16 M.2 (M1 = M1r here: 1,000 genes)
+l1_ratio: 0.5
+cv_repeats: 1                 # A16 M.2: one 5-fold CV (not 3x)
+cv_folds: 5
+coxnet: {max_iter: 1000000, tol: 1.0e-9}   # A8 settings
+m0: {n_iter: 100}
+rsf: {n_estimators: 500, min_samples_leaf: 15, n_jobs: 1}
+seed_inner_base: 1000000      # A16 M.3: inner seed 10^6 + 1000 r + b; reference b = 0
+seed_truth_inner_base: 2000000  # A16 M.3: truth model j uses 2*10^6 + j
+workers: 3
+est_seconds: {truth: 60, ref: 60, S1: 45, S3: 30, S1g: 45}   # skip rule only (execution)

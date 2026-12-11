@@ -1,0 +1,21 @@
+# SA8g (amendment A15 item 3; added sensitivity, not in §10): duplicate-aware M2t tuning, S1 only. Written 12 Oct 2026 (session 24), before any M2t fit.
+# = SA8_M2t.yaml apart from name, schemes, models and dup_aware_cv. The reference fit has no duplicates, so it equals SA8's.
+name: SA8g_M2t
+endpoint: tdm
+schemes: [S1]
+models: [M2t]
+B: 200
+seed_resample_base: 20261004
+seed_inner_base: 1000000      # folds and every forest in resample b use 10^6 + b (A15 item 1 = M2's seed)
+l1_ratio: 0.5
+cv_repeats: 3
+cv_folds: 5
+top_k: 1000                   # M2t inputs = M1r/M2 inputs (A15 item 1)
+coxnet: {alpha_min_ratio: 0.01, max_iter: 100000, tol: null}   # unused here (no Coxnet model)
+m0: {n_iter: 100}
+rsf: {n_estimators: 500, min_samples_leaf: 15, max_features: sqrt, n_jobs: 1}
+m2t: {grid: [[5, sqrt], [5, 0.1], [15, sqrt], [15, 0.1], [30, sqrt], [30, 0.1]], cv_folds: 5, n_estimators: 500, n_jobs: 1}
+workers: 3
+exclude_samples: []
+est_seconds: {ref: 45, S1: 40, S3: 22}   # execution only; from test_a15 --timing (Air, 4 threads: S3 14 s, S1 26 s)
+dup_aware_cv: true            # SA6 fold rule (A9 item 2) applied to M2t's inner CV

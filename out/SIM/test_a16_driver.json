@@ -1,0 +1,26 @@
+{
+ "SIM_core settings = SIM_identity_check settings (l1, CV, coxnet, m0, rsf)": {
+  "pass": true
+ },
+ "driver M0 = run_A M0 on GSE7390 S1 b=1 (<=1e-12)": {
+  "pass": true,
+  "max_abs": 0.0,
+  "secs": 0.0
+ },
+ "driver M2 = run_A M2 on GSE7390 S1 b=1 (<=1e-12)": {
+  "pass": true,
+  "max_abs": 0.0,
+  "secs": 2.9
+ },
+ "driver M1 = run_A M1 on GSE7390 S1 b=1 (<=1e-12)": {
+  "pass": true,
+  "max_abs": 0.0,
+  "secs": 63.5,
+  "alpha_equal": true,
+  "n_selected": 104,
+  "sel_equal": true
+ },
+ "_utc": "2026-10-13T22:18:27Z",
+ "_secs": 66.7,
+ "_all_pass": true
+}
